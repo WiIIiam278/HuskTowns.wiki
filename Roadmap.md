@@ -17,7 +17,7 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 
 ### More customization with translatable strings.
 * At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
-* Tracked in [Issue [Issue #34](https://github.com/WiIIiam278/HuskTownsDocs/issues/35)
+* Tracked in [Issue #27](https://github.com/WiIIiam278/HuskTowns/issues/27)
 
 ### More options for how the claim border particles appear
 * Tracked in [Issue #9](https://github.com/WiIIiam278/HuskTowns/issues/9)
