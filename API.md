@@ -6,7 +6,8 @@ There is not currently an Events API but this is planned to be implemented soon.
 
 ### Table of Contents
 - [Getting the API](#getting-the-api)
-    + [Example](#example)
+  * [Example](#gradle)
+  * [Maven](#maven)
 - [Using the API](#using-the-api)
   * [Check if a location or block is in the wilderness](#check-if-a-location-or-block-is-in-the-wilderness)
   * [Get the name of a town at a location](#get-the-name-of-a-town-at-a-location)
@@ -18,21 +19,45 @@ There is not currently an Events API but this is planned to be implemented soon.
   * [Get town bio / greeting / farewell message](#get-town-bio---greeting---farewell-message)
 
 ## Getting the API
-> ℹ️ Before you start: Add the plugin as a dependency on your project!
+HuskTownsAPI is available [from JitPack](https://jitpack.io/#WiIIiam278/HuskTowns).
 
-Make an instance of the API with `HuskTownsAPI#getInstance()`
-
-#### Example
-```java
-Plugin huskTowns = Bukkit.getPluginManager().getPlugin("HuskTowns");
-if (huskTowns == null) {
-  return;
-}
-if (!huskTowns.isEnabled()) {
-  return;
-}
-HuskTownsAPI huskTownsAPI = HuskTownsAPI.getInstance();
+### Gradle
+Add the JitPack repository in your root build.gradle at the end of repositories:
+```groovy
+	allprojects {
+		repositories {
+			maven { url 'https://jitpack.io' }
+		}
+	}
 ```
+Add the dependency, replacing `Tag` with the latest version of HuskTowns
+```groovy
+	dependencies {
+	        implementation 'com.github.WiIIiam278:HuskTowns:Tag'
+	}
+```
+
+### Maven
+Add the JitPack repository to your pom.xml
+```xml
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+```
+Add the dependency, replacing `Tag` with the latest version of HuskTowns
+```xml
+	<dependency>
+	    <groupId>com.github.WiIIiam278</groupId>
+	    <artifactId>HuskTowns</artifactId>
+	    <version>Tag</version>
+	</dependency>
+```
+
+### HuskTownsAPI.getInstance()
+Once you have added the API dependency, you can get an instance of it using `HuskTownsAPI.getInstance()`. This is the entrypoint for utilising the various methods, which you can look at on the [Javadoc](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskTowns/latest/javadoc/).
 
 ## Using the API
 ### Check if a location or block is in the wilderness
