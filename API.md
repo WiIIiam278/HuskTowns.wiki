@@ -157,7 +157,7 @@ if (townName == null) {
 }
 ```
 
-### Get whether the player can build at a location
+### Get whether the player can build at a location. There are also methods for checking if a player can open containers / interact with the environment.
 
 #### Method
 ```java
