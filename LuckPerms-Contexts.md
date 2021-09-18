@@ -3,7 +3,7 @@ If you are using [LuckPerms](https://luckperms.net) and would like to restrict p
 ## Requirements
 * LuckPerms v5.3+ installed on your server
 * HuskTowns installed on your server
-* In HuskTowns' config.yml, have `enabled: true` under the `integrations` --> `luckperms` section.
+* In HuskTowns' config.yml, ensure `enabled:` is set to `true` under the `integrations` --> `luckperms` section of the file.
 
 ## Contexts provided by HuskTowns
 > ℹ️ See the [LuckPerms Wiki](https://luckperms.net/wiki/Context) for how to make use of contexts.
