@@ -24,6 +24,7 @@ Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskT
 * 💰 [[Economy Integration]]  
 * 🗺️ [[Map Integration]]  
 * 🚪 [[HuskHomes Integration]]  
+* 🧶 [[LuckPerms Contexts]]  
 * ✍️ [Placeholders](Placeholder-Support)  
 ### Other
 * 📦 [[API]]  
