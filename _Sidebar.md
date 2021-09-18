@@ -19,6 +19,7 @@
 &nbsp;&nbsp;&nbsp;💰 [[Economy Integration]]  
 &nbsp;&nbsp;&nbsp;🗺️ [[Map Integration]]  
 &nbsp;&nbsp;&nbsp;🚪 [[HuskHomes Integration]]  
+&nbsp;&nbsp;&nbsp;🧶 [[LuckPerms Contexts]]  
 &nbsp;&nbsp;&nbsp;✍️ [Placeholders](Placeholder-Support)  
 **Other**  
 &nbsp;&nbsp;&nbsp;📦 [[API]]  
