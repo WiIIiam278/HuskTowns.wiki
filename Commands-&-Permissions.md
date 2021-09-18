@@ -8,6 +8,7 @@ This page contains a list of the various commands HuskTowns provides and the nee
 
 ## List of Commands
 Here's the list of HuskTowns commands and the relevant permission nodes. Many of these also have [command aliases](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases) you can use. Some of them can also be used with the respective `/town` subcommand.
+
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
 /town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
@@ -33,6 +34,7 @@ Command | Usage | Description | Permission
 
 ## /town Command
 Here's the available options for the /town command. All commands require the `husktowns.command.town` permission as well as any additional permissions if applicable in the table.
+
 Syntax | Description | Prerequisite | Permission
 ------------ | ------------ | ------------- | -------------
 `/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.create_town`
