@@ -18,6 +18,12 @@ data_storage_options:
     username: 'root'
     password: 'pa55w0rd'
     params: '?autoReconnect=true&useSSL=false'
+  connection_pool_options: # Hikari connection pooling SQL parameters; don't change unless you know what you're doing!
+    maximum_pool_size: 10
+    minimum_idle: 10
+    maximum_lifetime: 1800000
+    keepalive_time: 0
+    connection_timeout: 5000
   table_names: # Names for the tables on the database. Don't change unless you know what you are doing
     player_table: 'husktowns_players'
     towns_table: 'husktowns_towns'
