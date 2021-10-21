@@ -1,17 +1,17 @@
 This page contains a list of the various commands HuskTowns provides and the needed permissions for them.
 
 ### Jump to:
-* [List of commands](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#List-of-Commands)
-* [/town command arguments](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#town-command)
-* [Additional permissions](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Additional-permissions)
-* [Command alises](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases)
+* [List of commands](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#List-of-Commands)
+* [/town command arguments](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#town-command)
+* [Additional permissions](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#Additional-permissions)
+* [Command alises](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#Command-aliases)
 
 ## List of Commands
-Here's the list of HuskTowns commands and the relevant permission nodes. Many of these also have [command aliases](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#Command-aliases) you can use. Some of them can also be used with the respective `/town` subcommand.
+Here's the list of HuskTowns commands and the relevant permission nodes. Many of these also have [command aliases](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#Command-aliases) you can use. Some of them can also be used with the respective `/town` subcommand.
 
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
-/town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTownsDocs/wiki/Commands-&-Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
+/town | `/town <command>` ([see below](https://github.com/WiIIiam278/HuskTowns/wiki/Commands-&-Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
 /claim | `/claim` | Claim the chunk you are in for your town | `husktowns.command.claim`
 /unclaim | `/unclaim` | Unclaim a claimed chunk you are standing in | `husktowns.command.unclaim`
 /claimlist | `/claimlist [town] [page]` | View a list of a town's claims | `husktowns.command.claimlist`
