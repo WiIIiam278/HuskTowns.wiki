@@ -15,10 +15,6 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 ## The roadmap
 > :warning: The roadmap does not provide dates for when features will be added, but is in approximate order of priority to be added.
 
-### More customization with translatable strings.
-* At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
-* Tracked in [Issue #27](https://github.com/WiIIiam278/HuskTowns/issues/27)
-
 ### More options for how the claim border particles appear
 * Tracked in [Issue #9](https://github.com/WiIIiam278/HuskTowns/issues/9)
 
@@ -62,6 +58,10 @@ HuskTowns is designed to be a _simple bungee-compatible Towny-style protection p
 
 ## ✅ Done features
 >These features have been implemented and so are no longer in the roadmap
+
+### More customization with translatable strings.
+* At the moment there's a bunch of stuff that you can't customize the color of due to technical restrictions.
+* Tracked in [Issue #27](https://github.com/WiIIiam278/HuskTowns/issues/27)
 
 ### Ability to delete all claims with /delclaim all
 * This should definitely have a big red confirmation message, but should be possible - will require some cache updating cross-server.
