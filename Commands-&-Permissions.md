@@ -38,16 +38,18 @@ Here's the available options for the /town command. All commands require the `hu
 Syntax | Description | Prerequisite | Permission
 ------------ | ------------ | ------------- | -------------
 `/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.create_town`
-`/town settings [town]` | View & modify town options | Must be a trustee of a town (to edit) | (N/A)
-`/town flag [town] <chunk_type> <flag> <value>` | Modify town flags for each claim type | Must be a trustee of a town | (N/A)
-`/town deposit <$ amount>` | Deposit money into your town coffers | Must be in a town | (N/A)
-`/town leave` | Leave the town you are in | Must be in a town | (N/A)
-`/town rename <new name>` | Rename your town | Must be the town mayor | (N/A)
-`/town setspawn` | Set the town spawn where you're standing | Must be a trustee of a town and stand in a claim | (N/A)
-`/town spawn` | Teleport to your town's spawn | Must be in a town with a spawn set | Optional `husktowns.bypass_warmup` bypasses warmup time
+`/town settings [town]` | View & modify town options | Must be a trustee of a town (to edit) | `husktowns.command.town.settings`
+`/town flag [town] <chunk_type> <flag> <value>` | Modify town flags for each claim type | Must be a trustee of a town | `husktowns.command.town.flag`
+`/town deposit <$ amount>` | Deposit money into your town coffers | Must be in a town | `husktowns.command.town.deposit`
+`/town leave` | Leave the town you are in | Must be in a town | `husktowns.command.town.leave`
+`/town rename <new name>` | Rename your town | Must be the town mayor | `husktowns.command.town.rename`
+`/town setspawn` | Set the town spawn where you're standing | Must be a trustee of a town and stand in a claim | `husktowns.command.town.spawn.set`
+`/town spawn` | Teleport to your town's spawn | Must be in a town with a spawn set | `husktowns.command.town.spawn` Optional `husktowns.bypass_warmup` bypasses warmup time
 `/town info <town>` | View information about a town | (N/A) | (N/A)
-`/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | (N/A)
-`/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | (N/A)
+`/town player <player>` | View information about a player | (N/A) | `husktowns.command.town.player`
+`/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | `husktowns.command.town.greeting`
+`/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | `husktowns.command.town.farewell`
+`/town bio <new bio>` | Set a new town bio | Must be a turstee of a town | `husktowns.command.town.bio`
 `/town chat <message>` | See `/townchat` | Must be in a town | `husktowns.command.townchat`
 `/town list` | See `/townlist` | (N/A) | `husktowns.command.townlist`
 `/town claims` | See `/claimlist` | (N/A) | `husktowns.command.claimlist`
