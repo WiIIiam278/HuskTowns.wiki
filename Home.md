@@ -1,4 +1,4 @@
-[![Header](https://i.imgur.com/JckKnZZ.png "Header")](https://github.com/WiIIiam278/HuskTownsDocs/)
+[![Header](https://i.imgur.com/JckKnZZ.png "Header")](https://github.com/WiIIiam278/HuskTowns/)
 # HuskTowns Wiki
 
 Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskTowns plugin.
