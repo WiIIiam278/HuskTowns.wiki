@@ -1,6 +1,6 @@
 > ℹ️ This feature is available in **HuskTowns v1.8+** only.
 
-You can customize the roles members of a town may hold. Towns require at least two roles with different weights; a "mayor" role and a default citizen role, otherwise you will encounter errors.
+You can customize the roles members of a town may hold as well as the privileges within the town each role has. Towns require at least two roles with different weights; a "mayor" role and a default citizen role, otherwise you will encounter errors.
 
 ### Important
 * If you change the number of roles, you will need to reset your data - as the role weightings stored in the database will become incompatible.
