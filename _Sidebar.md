@@ -11,7 +11,7 @@
 **Configuration**  
 &nbsp;&nbsp;&nbsp;📄 [[Config File]]  
 &nbsp;&nbsp;&nbsp;📝 [[Messages File]]  
-&nbsp;&nbsp;&nbsp;🏙️ [[Town Role Privileges]]  
+&nbsp;&nbsp;&nbsp;🚩 [[Town Role Privileges]]  
 **Using**  
 &nbsp;&nbsp;&nbsp;🖥️ [Commands & Permissions](Commands-&-Permissions)  
 &nbsp;&nbsp;&nbsp;🏙️ [[Towns]]  
