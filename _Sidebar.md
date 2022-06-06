@@ -1,6 +1,6 @@
 ### **HuskTowns Wiki**  
 &nbsp;&nbsp;&nbsp;🏠 [[Home]]  
-&nbsp;&nbsp;&nbsp;🛒 [Buy HuskTowns](https://www.spigotmc.org/resources/husktowns.92672/):    
+&nbsp;&nbsp;&nbsp;📂 [Buy HuskTowns](https://www.spigotmc.org/resources/husktowns.92672/):    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🛒[Spigot](https://www.spigotmc.org/resources/husktowns.92672/)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🛒[Polymart](https://polymart.org/resource/husktowns.1056)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🛒[Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)      
