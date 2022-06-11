@@ -27,6 +27,7 @@ Placeholder | Replaced with | Notes
 `%husktowns_current_location_claim_type%` | Type of the claim the player is standing in (`regular`, `plot`, `farm`) | "Wilderness" if unclaimed
 `%husktowns_current_location_claim_time%`| Formatted date of when the claim being stood in was made | "Not claimed" if unclaimed
 `%husktowns_current_location_claimer_uuid%` | UUID of the person who made the claim being stood in | "Not claimed" if unclaimed
+`%husktowns_current_location_plot_owner%` | Name of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
 `%husktowns_current_location_plot_owner_uuid%` | UUID of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
 `%husktowns_current_location_town_coffer_balance%` | Bank balance of the town that owns the claim the player is currently standing in
 `%husktowns_current_location_town_level%` | Level of the town that owns the claim the player is currently standing in
