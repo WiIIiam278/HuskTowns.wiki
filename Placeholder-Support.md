@@ -26,6 +26,7 @@ Placeholder | Replaced with | Notes
 `%husktowns_current_location_can_build_mark%` | "✔" or "✘" if the player can build at their location | Instead of "Loading...", displays a loading icon instead while caches are initialising.
 `%husktowns_current_location_claim_type%` | Type of the claim the player is standing in (`regular`, `plot`, `farm`) | "Wilderness" if unclaimed
 `%husktowns_current_location_claim_time%`| Formatted date of when the claim being stood in was made | "Not claimed" if unclaimed
+`%husktowns_current_location_claimer%` | Name of the person who made the claim being stood in | "Not claimed" if unclaimed
 `%husktowns_current_location_claimer_uuid%` | UUID of the person who made the claim being stood in | "Not claimed" if unclaimed
 `%husktowns_current_location_plot_owner%` | Name of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
 `%husktowns_current_location_plot_owner_uuid%` | UUID of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
