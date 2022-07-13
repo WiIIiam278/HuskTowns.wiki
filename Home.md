@@ -1,31 +1,30 @@
-[![Header](https://i.imgur.com/JckKnZZ.png "Header")](https://github.com/WiIIiam278/HuskTowns/)
-# HuskTowns Wiki
+# [![HuskTowns banner](https://user-images.githubusercontent.com/31187453/178824719-78492944-61e7-416f-9283-6132cb8657cd.png)](https://github.com/WiIIiam278/HuskTowns)
 
-Welcome to the **HuskTowns Wiki**, the documentation and help wiki for the HuskTowns plugin.
+Welcome! This is the plugin documentation for HuskTowns. Please click through to the topic you'd like to read about.
 
-## Browse The Wiki  
-* 🏠 [[Home]]  
-* 🛒 [Buy HuskTowns](https://www.spigotmc.org/resources/husktowns.92672/):    
-  * 🛒[Spigot](https://www.spigotmc.org/resources/husktowns.92672/)    
-  * 🛒[Polymart](https://polymart.org/resource/husktowns.1056)    
-  * 🛒[Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)      
-* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
-### Installation
+## Guides
 * 📚 [[Setup]]  
-* 🔗 [[Multi-cluster setup]]   
-### Configuration
+  * 🔗 [[Multi-cluster setup]]   
 * 📄 [[Config File]]  
 * 📝 [[Messages File]]  
-### Using
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)  
 * 🏙️ [[Towns]]  
 * 🚨 [[Claims]]  
-### Integrations
+* 🔨 [[Town Roles]]
+
+## Documentation
+* 🖥️ [Commands & Permissions](Commands-&-Permissions)  
 * 💰 [[Economy Integration]]  
 * 🗺️ [[Map Integration]]  
 * 🚪 [[HuskHomes Integration]]  
 * 🧶 [[LuckPerms Contexts]]  
 * ✍️ [Placeholders](Placeholder-Support)  
-### Other
 * 📦 [[API]]  
 * 🚧 [[Roadmap]]
+
+## Links
+* 💻 [GitHub](https://github.com/WiIIiam278/HuskTowns)
+* 🛒 [Buy HuskTowns](https://www.spigotmc.org/resources/husktowns.92672/):    
+  * 🛒[Spigot](https://www.spigotmc.org/resources/husktowns.92672/)    
+  * 🛒[Polymart](https://polymart.org/resource/husktowns.1056)    
+  * 🛒[Songoda](https://songoda.com/marketplace/product/husktowns-a-simple-bungee-compatible-towny-style-protection-plugin.622)      
+* 💬 [Discord Support](https://discord.gg/tVYhJfyDWG)  
