@@ -13,9 +13,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 
 ## Documentation
 * 🖥️ [Commands & Permissions](Commands-&-Permissions)  
-* 💰 [[Economy Integration]]  
 * 🗺️ [[Map Integration]]  
-* 🚪 [[HuskHomes Integration]]  
 * 🧶 [[LuckPerms Contexts]]  
 * ✍️ [Placeholders](Placeholder-Support)  
 * 📦 [[API]]  
