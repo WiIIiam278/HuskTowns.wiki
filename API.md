@@ -1,4 +1,4 @@
-[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
+[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
 # HuskSync API v1
  ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
 
