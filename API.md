@@ -1,8 +1,10 @@
-HuskTowns provides a **[Developer API](https://github.com/WiIIiam278/HuskTownsAPI)**. 
+[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskSync/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
+# HuskSync API v1
+ ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
+
+The HuskTowns API provides methods to get data from HuskTowns directly.
 
 The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. This page contains how to use the API and provides example usages for developers.
-
-There is not currently an Events API but this is planned to be implemented soon.
 
 ### Table of Contents
 - [Getting the API](#getting-the-api)
