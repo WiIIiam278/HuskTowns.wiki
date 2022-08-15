@@ -1,5 +1,5 @@
 [![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
-# HuskSync API v1
+# HuskTowns API v1
  ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
 
 The HuskTowns API provides methods to get data from HuskTowns directly.
