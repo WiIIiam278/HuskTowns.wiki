@@ -1,4 +1,4 @@
-[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskSync)
+[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
 # HuskTowns API v1
  ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
 
@@ -35,7 +35,7 @@ Add the JitPack repository in your root build.gradle at the end of repositories:
 Add the dependency, replacing `Tag` with the latest version of HuskTowns
 ```groovy
 	dependencies {
-	        implementation 'com.github.WiIIiam278:HuskTowns:Tag'
+	        implementation 'net.william278:HuskTowns:Tag'
 	}
 ```
 
@@ -52,7 +52,7 @@ Add the JitPack repository to your pom.xml
 Add the dependency, replacing `Tag` with the latest version of HuskTowns
 ```xml
 	<dependency>
-	    <groupId>com.github.WiIIiam278</groupId>
+	    <groupId>net.william278</groupId>
 	    <artifactId>HuskTowns</artifactId>
 	    <version>Tag</version>
 	</dependency>
