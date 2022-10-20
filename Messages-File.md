@@ -66,7 +66,7 @@ HuskTowns is formatted with MineDown. The table below outlines the basic formatt
  Insertion          |` [Text](insert=insert into input)     `| Insert into input on shift click, can be combined with other events
 
 ## Example (English) Messages.yml
-```yml
+```yaml
 error_no_permission: '[Error:](#ff3300) [You do not have permission to use this command](#ff7e5e)'
 error_invalid_syntax: '[Error:](#ff3300) [Invalid syntax. Usage: %1%](#ff7e5e)'
 error_invalid_town: '[Error:](#ff3300) [Please specify a valid name of a town](#ff7e5e show_text=&7Note: Town names are case sensitive!)'
