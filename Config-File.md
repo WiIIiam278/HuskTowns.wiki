@@ -1,7 +1,7 @@
 This page contains an annotated version of the `config.yml` file that should show how you can configure HuskTowns.
 
 ## Config.yml
-```yml
+```yaml
 #  ------------------------------
 # |       HuskTowns Config       |
 # |    Developed by William278   |
