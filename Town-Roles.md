@@ -9,7 +9,7 @@ You can customize the roles members of a town may hold as well as the privileges
 
 ## Defining roles
 Roles are defined in the config as follows, which is a copy of the default setup.
-```yml
+```yaml
 town_roles:
   MAYOR:
     weight: 3
