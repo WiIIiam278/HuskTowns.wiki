@@ -12,7 +12,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 * 🔨 [[Town Roles]]
 
 ## Documentation
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)
+* 🖥️ [[Commands and Permissions]]
 * 🗺️ [[Map Integration]]
 * 🧶 [[LuckPerms Contexts]]
 * ✍️ [Placeholders](Placeholder-Support)
