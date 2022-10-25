@@ -8,7 +8,7 @@
 * 🔨 [[Town Roles]]
 
 ## Documentation
-* 🖥️ [Commands & Permissions](Commands-&-Permissions)
+* 🖥️ [[Commands and Permissions]]
 * 🗺️ [[Map Integration]]
 * 🧶 [[LuckPerms Contexts]]
 * ✍️ [Placeholders](Placeholder-Support)
