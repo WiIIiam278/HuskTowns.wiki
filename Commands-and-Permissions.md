@@ -1,10 +1,10 @@
 This page contains a list of the various commands HuskTowns provides and the needed permissions for them.
 
 ### Jump to:
-* [List of commands](Commands-&-Permissions#List-of-Commands)
-* [/town command arguments](Commands-&-Permissions#town-command)
-* [Additional permissions](Commands-&-Permissions#Additional-permissions)
-* [Command alises](Commands-&-Permissions#Command-aliases)
+* [List of commands](#List-of-Commands)
+* [/town command arguments](#Town-command)
+* [Additional permissions](#Additional-permissions)
+* [Command alises](#Command-aliases)
 
 ## List of Commands
 Here's the list of HuskTowns commands and the relevant permission nodes. Many of these also have [command aliases](Commands-&-Permissions#Command-aliases) you can use. Some of them can also be used with the respective `/town` subcommand.
