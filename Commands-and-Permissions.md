@@ -62,6 +62,7 @@ Syntax | Description | Prerequisite | Permission
 `/town demote <player>` | See `/demote` | Must be the town mayor | `husktowns.command.demote`
 `/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | `husktowns.command.plot`
 `/town transfer <player>` | See `/transfer` | Must be the town mayor | `husktowns.command.transfer`
+`/town disband [confirm] | Disband a town | Must be the town mayor | `husktowns.command.town.disband`
 `/town help [page]` | View a list of HuskTowns commands | (N/A) | (N/A)
 
 ## Additional permissions
