@@ -2,7 +2,7 @@ This page contains a list of the various commands HuskTowns provides and the nee
 
 ### Jump to:
 * [List of commands](#List-of-Commands)
-* [/town command arguments](#Town-command)
+* [/town command arguments](#town-command)
 * [Additional permissions](#Additional-permissions)
 * [Command alises](#Command-aliases)
 
@@ -11,7 +11,7 @@ Here's the list of HuskTowns commands and the relevant permission nodes. Many of
 
 Command | Usage | Description | Permission
 ------------ | ------------ | ------------- | -------------
-/town | `/town <command>` ([see below](Commands-&-Permissions#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
+/town | `/town <command>` ([see below](#town-command)) | Create, manage & view details about towns | `husktowns.command.town`
 /claim | `/claim` | Claim the chunk you are in for your town | `husktowns.command.claim`
 /unclaim | `/unclaim` | Unclaim a claimed chunk you are standing in | `husktowns.command.unclaim`
 /claimlist | `/claimlist [town] [page]` | View a list of a town's claims | `husktowns.command.claimlist`
@@ -37,15 +37,15 @@ Here's the available options for the /town command. All commands require the `hu
 
 Syntax | Description | Prerequisite | Permission
 ------------ | ------------ | ------------- | -------------
-`/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.create_town`
+`/town create <name>` | Create a new town with the name | Must **not** be in a town | `husktowns.command.town.create`
 `/town settings [town]` | View & modify town options | Must be a trustee of a town (to edit) | `husktowns.command.town.settings`
 `/town flag [town] <chunk_type> <flag> <value>` | Modify town flags for each claim type | Must be a trustee of a town | `husktowns.command.town.flag`
 `/town deposit <$ amount>` | Deposit money into your town coffers | Must be in a town | `husktowns.command.town.deposit`
 `/town leave` | Leave the town you are in | Must be in a town | `husktowns.command.town.leave`
 `/town rename <new name>` | Rename your town | Must be the town mayor | `husktowns.command.town.rename`
 `/town setspawn` | Set the town spawn where you're standing | Must be a trustee of a town and stand in a claim | `husktowns.command.town.spawn.set`
-`/town spawn` | Teleport to your town's spawn | Must be in a town with a spawn set | `husktowns.command.town.spawn` Optional `husktowns.bypass_warmup` bypasses warmup time
-`/town info <town>` | View information about a town | (N/A) | (N/A)
+`/town spawn` | Teleport to your town's spawn | Must be in a town with a spawn set | `husktowns.command.town.spawn` (Use `husktowns.bypass_warmup` to bypasses the warmup timer)
+`/town info <town>` | View information about a town | (N/A) | `husktowns.command.town.info`
 `/town player <player>` | View information about a player | (N/A) | `husktowns.command.town.player`
 `/town greeting <new message>` | Set a new town greeting message | Must be a trustee of a town | `husktowns.command.town.greeting`
 `/town farewell <new message>` | Set a new town farewell message | Must be a trustee of a town | `husktowns.command.town.farewell`
@@ -63,7 +63,7 @@ Syntax | Description | Prerequisite | Permission
 `/town plot [set/unset/assign/claim/unclaim]` | See `/plot` | Must be a trustee of a town | `husktowns.command.plot`
 `/town transfer <player>` | See `/transfer` | Must be the town mayor | `husktowns.command.transfer`
 `/town disband [confirm]` | Disband a town | Must be the town mayor | `husktowns.command.town.disband`
-`/town help [page]` | View a list of HuskTowns commands | (N/A) | (N/A)
+`/town help [page]` | View a list of HuskTowns commands | (N/A) | `husktowns.command.town.help`
 
 ## Additional permissions
 * `husktowns.*`-  Grant ALL permissions
@@ -73,7 +73,7 @@ Syntax | Description | Prerequisite | Permission
 * `husktowns.bypass_warmup` - Grants the ability to bypass the teleport warmup countdown. If you are integrating with HuskHomes, then the settings and permissions for this are controlled by that plugin. [See the HuskHomes wiki for information on this](https://github.com/WiIIiam278/HuskHomes2/wiki/Permissions).
 
 ## Command aliases
-> ℹ️ You can make your own command aliases in the spigot-provided commands.yml
+> ℹ️ You can make your own command aliases in the spigot-provided `commands.yml`
 
 * `/town`: `/t`
 * `/unclaim`: `/delclaim`, `/abandonclaim`
