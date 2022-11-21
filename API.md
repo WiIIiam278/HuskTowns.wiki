@@ -1,24 +1,43 @@
 [![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
 # HuskTowns API v1
- ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
+![](https://jitpack.io/v/net.william278/HuskTowns.svg)
 
 The HuskTowns API provides methods to get data from HuskTowns directly.
 
 The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. This page contains how to use the API and provides example usages for developers.
 
 ### Table of Contents
-- [Getting the API](#getting-the-api)
-  * [Example](#gradle)
-  * [Maven](#maven)
-- [Using the API](#using-the-api)
-  * [Check if a location or block is in the wilderness](#check-if-a-location-or-block-is-in-the-wilderness)
-  * [Get the name of a town at a location](#get-the-name-of-a-town-at-a-location)
-  * [Get whether a player is in a town](#get-whether-a-player-is-in-a-town)
-  * [Get the name of a town a player is in](#get-the-name-of-a-town-a-player-is-in)
-  * [Get whether the player can build at a location](#get-whether-the-player-can-build-at-a-location)
-  * [Get a list of all the town names](#get-a-list-of-all-the-town-names)
-  * [Get a list of all the town names who have a public spawn](#get-a-list-of-all-the-town-names-who-have-a-public-spawn)
-  * [Get town bio / greeting / farewell message](#get-town-bio---greeting---farewell-message)
+- [HuskTowns API v1](#husktowns-api-v1)
+    - [Table of Contents](#table-of-contents)
+  - [Getting the API](#getting-the-api)
+    - [Gradle](#gradle)
+    - [Maven](#maven)
+    - [HuskTownsAPI.getInstance()](#husktownsapigetinstance)
+  - [Using the API](#using-the-api)
+    - [Check if a location or block is in the wilderness](#check-if-a-location-or-block-is-in-the-wilderness)
+      - [Method](#method)
+      - [Example](#example)
+    - [Get the name of a town at a location](#get-the-name-of-a-town-at-a-location)
+      - [Method](#method-1)
+      - [Example](#example-1)
+    - [Get whether a player is in a town](#get-whether-a-player-is-in-a-town)
+      - [Method](#method-2)
+      - [Example](#example-2)
+    - [Get the name of a town a player is in](#get-the-name-of-a-town-a-player-is-in)
+      - [Method](#method-3)
+      - [Example](#example-3)
+    - [Get whether the player can build at a location. There are also methods for checking if a player can open containers / interact with the environment.](#get-whether-the-player-can-build-at-a-location-there-are-also-methods-for-checking-if-a-player-can-open-containers--interact-with-the-environment)
+      - [Method](#method-4)
+      - [Example](#example-4)
+    - [Get a list of all the town names](#get-a-list-of-all-the-town-names)
+      - [Method](#method-5)
+      - [Example](#example-5)
+    - [Get a list of all the town names who have a public spawn](#get-a-list-of-all-the-town-names-who-have-a-public-spawn)
+      - [Method](#method-6)
+      - [Example](#example-6)
+    - [Get town bio / greeting / farewell message](#get-town-bio--greeting--farewell-message)
+      - [Methods](#methods)
+      - [Example](#example-7)
 
 ## Getting the API
 HuskTownsAPI is available [from JitPack](https://jitpack.io/#WiIIiam278/HuskTowns).

@@ -1,8 +1,4 @@
-> ### HuskTowns guide
-> [[Towns]]<br>
-> [[Claims]]
-
-**Towns** are at the heart of the HuskTowns plugin. All towns have one mayor and can have a certain of members dependent on the town level. Members can additionally be trusted to give them additional privileges. Towns allow players to claim land to protect their stuff.
+**Towns** are at the heart of the HuskTowns plugin. All towns have one mayor and can have a certain of members dependent on the town level. Members can additionally be trusted to give them additional privileges. Towns allow players to claim land to protect their stuff (see [[Claims]] for more on this).
 
 ## Creating a town
 <img src="https://i.gyazo.com/3bbff68b56aa23b4a8be5301ee227bb2.gif" height="275" />

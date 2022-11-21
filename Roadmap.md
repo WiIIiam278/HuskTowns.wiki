@@ -1,5 +1,3 @@
-![](https://i.imgur.com/d1z7sci.png)
-
 Welcome to the **HuskTowns roadmap**!
 
 This is a roadmap of the plans for future versions of HuskTowns and my plans for it. I get a lot of feature requests for the plugin with users wanting to do things and coming up with their own solution, so this page acts as my interpretation and planning of stuff. This page can be added to and changed at any time and doesn't guarantee I will add it - especially not exactly to the specification described, but rather should give you an indication of what my plans are for implementing commonly requested features.

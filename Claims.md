@@ -1,8 +1,4 @@
-> ### HuskTowns guide
-> [[Towns]]<br>
-> [[Claims]]
-
-**Claims** can be made by towns to protect land from outsiders and are the main purpose of towns. Towns can claim a certain number of chunks in the world based on their town level which will be protected from grief by outsiders. Claimed chunks within a town can then be made into plots which players can then be assigned and added to - or farms, which can provide public utility.
+**Claims** can be made by [[Towns]] to protect land from outsiders and are the main purpose of towns. Towns can claim a certain number of chunks in the world based on their town level which will be protected from grief by outsiders. Claimed chunks within a town can then be made into plots which players can then be assigned and added to - or farms, which can provide public utility.
 
 ## Claiming land & the town map
 <img src="https://i.gyazo.com/047f7c3e82d49e04e629d29169f4fd66.gif" height="275" />

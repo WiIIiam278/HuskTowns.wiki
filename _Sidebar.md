@@ -2,7 +2,7 @@
 * 📚 [[Setup]]
   * 🔗 [[Multi-cluster setup]]
 * 📄 [[Config File]]
-* 📝 [[Messages File]]
+* 📝 [[Translations]]
 * 🏙️ [[Towns]]
 * 🚨 [[Claims]]
 * 🔨 [[Town Roles]]

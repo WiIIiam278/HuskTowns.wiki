@@ -1,4 +1,4 @@
-# [![HuskTowns banner](https://user-images.githubusercontent.com/31187453/178824719-78492944-61e7-416f-9283-6132cb8657cd.png)](https://github.com/WiIIiam278/HuskTowns)
+# [![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
 
 Welcome! This is the plugin documentation for HuskTowns. Please click through to the topic you'd like to read about.
 
@@ -6,7 +6,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 * 📚 [[Setup]]
   * 🔗 [[Multi-cluster setup]]
 * 📄 [[Config File]]
-* 📝 [[Messages File]]
+* 📝 [[Translations]]
 * 🏙️ [[Towns]]
 * 🚨 [[Claims]]
 * 🔨 [[Town Roles]]
