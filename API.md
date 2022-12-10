@@ -54,7 +54,7 @@ Add the JitPack repository in your root build.gradle at the end of repositories:
 Add the dependency, replacing `Tag` with the latest version of HuskTowns
 ```groovy
 	dependencies {
-	        implementation 'net.william278:HuskTowns:Tag'
+	        compileOnly'net.william278:HuskTowns:Tag'
 	}
 ```
 
@@ -74,6 +74,7 @@ Add the dependency, replacing `Tag` with the latest version of HuskTowns
 	    <groupId>net.william278</groupId>
 	    <artifactId>HuskTowns</artifactId>
 	    <version>Tag</version>
+        <scope>provided</scope>
 	</dependency>
 ```
 
