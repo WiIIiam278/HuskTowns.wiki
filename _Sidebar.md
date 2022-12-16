@@ -11,7 +11,7 @@
 * 🖥️ [[Commands and Permissions]]
 * 🗺️ [[Map Integration]]
 * 🧶 [[LuckPerms Contexts]]
-* ✍️ [Placeholders](Placeholder-Support)
+* ✍️ [[Placeholder Support]]
 * 📦 [[API]]
 * 🚧 [[Roadmap]]
 
