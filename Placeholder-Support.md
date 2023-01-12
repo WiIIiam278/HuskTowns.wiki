@@ -1,4 +1,4 @@
-HuskTowns provides **placeholders** through the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) via a [special expansion](https://api.extendedclip.com/expansions/husktowns/).
+HuskTowns provides placeholders through the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) via a [special expansion](https://api.extendedclip.com/expansions/husktowns/).
 
 ## Setup
 1. Install PAPI and HuskTowns (version 1.3.1+) on your server

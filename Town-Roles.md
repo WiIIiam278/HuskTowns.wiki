@@ -1,5 +1,3 @@
-> ℹ️ This feature is available in **HuskTowns v1.8+** only.
-
 You can customize the roles members of a town may hold as well as the privileges within the town each role has. Towns require at least two roles with different weights; a "mayor" role and a default citizen role, otherwise you will encounter errors.
 
 ### Important
@@ -8,83 +6,86 @@ You can customize the roles members of a town may hold as well as the privileges
 * You can also change the role name as you see fit. It's the weightings which cannot change as those are stored in the database.
 
 ## Defining roles
-Roles are defined in the config as follows, which is a copy of the default setup.
-```yaml
-town_roles:
-  MAYOR:
-    weight: 3
-    display_name: 'Mayor'
-    town_privileges:
-      - plot_unclaim_other
-      - bio
-      - evict
-      - promote
-      - demote
-      - flag
-      - rename
-  TRUSTED:
-    weight: 2
-    display_name: 'Trustee'
-    town_privileges:
-      - farm
-      - plot
-      - plot_assign
-      - trusted_access
-      - unclaim
-      - claim
-      - greeting
-      - farewell
-      - invite
-      - setspawn
-      - publicspawn
-  CITIZEN:
-    weight: 1
-    display_name: 'Citizen'
-    town_privileges:
-      - deposit
-      - chat
-      - spawn
+Roles are defined in the town `roles.yml` file below, which is a copy of the default setup.
+<details>
+<summary>roles.yml</summary>
 
+```yaml
+# ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+# ┃  HuskTowns town role config  ┃
+# ┃    Developed by William278   ┃
+# ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+# ┣╸ This file is for configuring town roles and associated privileges.
+# ┣╸ Each role is mapped to a weight, identifying its hierarchical position. Each weight is also mapped to the role name.
+# ┗╸ Documentation: https://william278.net/docs/husktowns/town-roles
+names:
+  '3': Mayor
+  '2': Trustee
+  '1': Resident
+roles:
+  '3':
+  - set_bio
+  - evict
+  - promote
+  - demote
+  - withdraw
+  - level_up
+  - set_rules
+  - rename
+  - set_color
+  '2':
+  - set_farm
+  - set_plot
+  - manage_plot_members
+  - trusted_access
+  - unclaim
+  - claim
+  - set_greeting
+  - set_farewell
+  - invite
+  - set_spawn
+  - spawn_privacy
+  - view_logs
+  '1':
+  - deposit
+  - chat
+  - spawn
 ```
 
-### Role requirements
-Each role must have:
-* An identifier (CITIZEN)
-* A weight (1)
-* A display name ('Citizen')
-* A list (can be empty) of role privileges (detailed below) that this role has.
+</details>
 
-### Role metadata
-* The role weight identifies the rank of the role in the town. 
-* Roles with higher weightings are more important - the role with the highest weighting is the mayor and the role with the lowest weighting is the default role for newly joined citizens.
-* Roles inherit privileges from all roles with a lower weighting, so there's no need to duplicate them.
-* Role weightings must be unique.
+### Roles
 
-### Role privileges
+### Privileges
 Role privileges are how you specify what rights each role has in your town. The below table is a list of all these privileges and what rights they give each role. If you don't assign a privilege to a role, nobody will be able to perform that action, so make sure they are all assigned.
 
-| Privilege            | Description |
-| -------------------- | ----------- |
-| `bio`                | Ability to change the town bio     |
-| `evict`              | Ability to kick town members (cannot evict members with an equal or higher rank thank you)     |
-| `promote`            | Ability to promote town members (cannot promote players to your rank or to a rank higher than you)     |
-| `demote`             | Ability to demote town members (cannot demote players with an equal or higher rank than you)    |
-| `flag`               | Ability to modify town flags     |
-| `rename`             | Ability to rename the town     |
-| `farm`               | Ability to convert claimed chunks into farms and vice versa     |
-| `plot`               | Ability to convert claimed chunks into plots and vice versa (the plot_unclaim_other is required to convert claimed plots back, though)     |
-| `plot_assign`        | Ability to assign town members to a plot     |
-| `plot_unclaim_other` | Ability to unclaim a plot assigned to someone     |
-| `trusted_access`     | Ability to build outside your assigned plot chunk(s), including in regular claimed chunks.      |
-| `claim`              | Ability to claim chunks for your town     |
-| `unclaim`            | Ability to unclaim chunks from your town     |
-| `greeting`           | Ability to change the town greeting message     |
-| `farewell`           | Ability to change the town farewell message     |
-| `invite`             | Ability to invite new members to your town     |
-| `spawn`              | Ability to teleport to your town's spawn     |
-| `setspawn`           | Ability to update the town spawn     |
-| `publicspawn`        | Ability to toggle the privacy of your town's spawn     |
-| `deposit`            | Ability to deposit money into your town coffers     |
-| `chat`               | Ability to use the town chat     |
+> ✅ Remember that higher roles inherit privileges from lower-weighted roles.
 
-Some actions are automatically given to only the mayor - such as the ability to disband and transfer ownership of a town. Only one player can be the mayor. If you'd like a "co-mayor" setup, it's recommended that you define two roles - one "true" "mayor" with the highest weighting, and a "co-mayor" weighting just below that, and assign that role all the privileges. Higher roles inherit privileges from lower-weighted role, remember.
+| Privilege             | Description                                            |
+|-----------------------|--------------------------------------------------------|
+| `set_bio`             | Update the town bio                                    |
+| `evict`               | Evict a town member                                    |
+| `promote`             | Promote a town member to a higher role                 |
+| `demote`              | Demote a member to a lower role                        |
+| `withdraw`            | Withdraw from the coffers to their own bank balance    |
+| `level_up`            | Spend money from the coffers to level up the town      |
+| `set_rules`           | Update the town claim/flag rule settings               |
+| `rename`              | Rename the town                                        |
+| `set_color`           | Set the town color                                     |
+| `set_farm`            | Make a claimed chunk into a farm                       |
+| `set_plot`            | Make a claimed chunk into a plot                       |
+| `manage_plot_members` | Add members and managers to a plot                     |
+| `trusted_access`      | Build anywhere in the town, including outside of plots |
+| `unclaim`             | Remove a claim                                         |
+| `claim`               | Create a claim                                         |
+| `set_greeting`        | Update the town greeting message                       |
+| `set_farewell`        | Update the town farewell message                       |
+| `invite`              | Invite a player to the town                            |
+| `set_spawn`           | Update the town spawn position                         |
+| `spawn_privacy`       | Update the privacy of the town spawn                   |
+| `view_logs`           | View the town audit logs                               |
+| `deposit`             | Deposit money into the town coffers                    |
+| `chat`                | Use the town chat                                      |
+| `spawn`               | Teleport to the town spawn if it is private            |
+
+Some actions are automatically given to only the mayor - such as the ability to disband and transfer ownership of a town. Only one player can be the mayor. If you'd like a "co-mayor" setup, it's recommended that you define two roles - one *true* "mayor" with the highest weighting, and a "co-mayor" weighting just below that, and assign that role all the privileges.

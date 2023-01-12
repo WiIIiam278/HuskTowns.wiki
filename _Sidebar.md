@@ -1,19 +1,15 @@
 ## Guides
 * 📚 [[Setup]]
-  * 🔗 [[Multi-cluster setup]]
-* 📄 [[Config File]]
+* ⛅ [[Redis Support]]
+* 📄 [[Config Files]]
 * 📝 [[Translations]]
-* 🏙️ [[Towns]]
-* 🚨 [[Claims]]
-* 🔨 [[Town Roles]]
 
 ## Documentation
-* 🖥️ [[Commands and Permissions]]
-* 🗺️ [[Map Integration]]
 * 🧶 [[LuckPerms Contexts]]
+* 🗺️ [[Map Integration]]
 * ✍️ [[Placeholder Support]]
-* 📦 [[API]]
-* 🚧 [[Roadmap]]
+* 🔨 [[Town Roles]]
+* 📦 [[API v1]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskTowns)

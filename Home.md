@@ -1,23 +1,19 @@
-# [![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
+![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner.png)
 
 Welcome! This is the plugin documentation for HuskTowns. Please click through to the topic you'd like to read about.
 
 ## Guides
 * 📚 [[Setup]]
-  * 🔗 [[Multi-cluster setup]]
-* 📄 [[Config File]]
+* ⛅ [[Redis Support]]
+* 📄 [[Config Files]]
 * 📝 [[Translations]]
-* 🏙️ [[Towns]]
-* 🚨 [[Claims]]
-* 🔨 [[Town Roles]]
 
 ## Documentation
-* 🖥️ [[Commands and Permissions]]
-* 🗺️ [[Map Integration]]
 * 🧶 [[LuckPerms Contexts]]
-* ✍️ [Placeholders](Placeholder-Support)
-* 📦 [[API]]
-* 🚧 [[Roadmap]]
+* 🗺️ [[Map Integration]]
+* ✍️ [[Placeholder Support]]
+* 🔨 [[Town Roles]]
+* 📦 [[API v1]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskTowns)

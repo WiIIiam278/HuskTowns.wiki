@@ -1,88 +1,83 @@
-[![HuskTowns banner](https://raw.githubusercontent.com/WiIIiam278/HuskTowns/master/images/banner-graphic.png)](https://github.com/WiIIiam278/HuskTowns)
-# HuskTowns API v1
 ![](https://jitpack.io/v/net.william278/HuskTowns.svg)
 
-The HuskTowns API provides methods to get data from HuskTowns directly.
+> ⚠️ **API v1 is deprecated**. Please refer to the new HuskTowns [[API]] v2 for the current API specification.
+
+The HuskTowns API v1 provides methods to get data from HuskTowns directly. API v1 has been deprecated and superceeded by the HuskTownsAPI v2 (See the new [[API]] documentation for more information).
 
 The API accesses cached data and can be used to check for things such as players being able to build on certain chunks, etc. This page contains how to use the API and provides example usages for developers.
 
-### Table of Contents
-- [HuskTowns API v1](#husktowns-api-v1)
-    - [Table of Contents](#table-of-contents)
-  - [Getting the API](#getting-the-api)
-    - [Gradle](#gradle)
-    - [Maven](#maven)
-    - [HuskTownsAPI.getInstance()](#husktownsapigetinstance)
-  - [Using the API](#using-the-api)
-    - [Check if a location or block is in the wilderness](#check-if-a-location-or-block-is-in-the-wilderness)
-      - [Method](#method)
-      - [Example](#example)
-    - [Get the name of a town at a location](#get-the-name-of-a-town-at-a-location)
-      - [Method](#method-1)
-      - [Example](#example-1)
-    - [Get whether a player is in a town](#get-whether-a-player-is-in-a-town)
-      - [Method](#method-2)
-      - [Example](#example-2)
-    - [Get the name of a town a player is in](#get-the-name-of-a-town-a-player-is-in)
-      - [Method](#method-3)
-      - [Example](#example-3)
-    - [Get whether the player can build at a location. There are also methods for checking if a player can open containers / interact with the environment.](#get-whether-the-player-can-build-at-a-location-there-are-also-methods-for-checking-if-a-player-can-open-containers--interact-with-the-environment)
-      - [Method](#method-4)
-      - [Example](#example-4)
-    - [Get a list of all the town names](#get-a-list-of-all-the-town-names)
-      - [Method](#method-5)
-      - [Example](#example-5)
-    - [Get a list of all the town names who have a public spawn](#get-a-list-of-all-the-town-names-who-have-a-public-spawn)
-      - [Method](#method-6)
-      - [Example](#example-6)
-    - [Get town bio / greeting / farewell message](#get-town-bio--greeting--farewell-message)
-      - [Methods](#methods)
-      - [Example](#example-7)
+## Table of contents
+1. Adding the API to your project
+   1. Setup with Maven
+   2. Setup with Gradle
+   3. Adding a dependency
+   4. Getting an instance
+2. API Examples
 
-## Getting the API
-HuskTownsAPI is available [from JitPack](https://jitpack.io/#WiIIiam278/HuskTowns).
+## 1 API Introduction
+### 1.1 Setup with Maven
+<details>
+<summary>Maven setup information</summary>
 
-### Gradle
-Add the JitPack repository in your root build.gradle at the end of repositories:
-```groovy
-	allprojects {
-		repositories {
-			maven { url 'https://jitpack.io' }
-		}
-	}
-```
-Add the dependency, replacing `Tag` with the latest version of HuskTowns
-```groovy
-	dependencies {
-	        compileOnly'net.william278:HuskTowns:Tag'
-	}
-```
-
-### Maven
-Add the JitPack repository to your pom.xml
+- Add the repository to your `pom.xml` as per below.
 ```xml
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 ```
-Add the dependency, replacing `Tag` with the latest version of HuskTowns
+- Add the dependency to your `pom.xml` as per below.
 ```xml
-	<dependency>
-	    <groupId>net.william278</groupId>
-	    <artifactId>HuskTowns</artifactId>
-	    <version>Tag</version>
-        <scope>provided</scope>
-	</dependency>
+<dependency>
+    <groupId>net.william278</groupId>
+    <artifactId>HuskTowns</artifactId>
+    <version>1.8.2</version>
+    <scope>provided</scope>
+</dependency>
+```
+</details>
+
+### 1.2 Setup with Gradle
+<details>
+<summary>Gradle setup information</summary>
+
+- Add the dependency like so to your `build.gradle`:
+```groovy
+allprojects {
+	repositories {
+		maven { url 'https://jitpack.io' }
+	}
+}
+```
+- Add the dependency as per below.
+
+```groovy
+dependencies {
+    compileOnly 'net.william278:HuskTowns:1.8.2'
+}
+```
+</details>
+
+### 1.3 Adding HuskTowns as a dependency
+- Add HuskTowns to your `softdepend` (if you want to optionally use HuskTowns) or `depend` (if your plugin relies on HuskTowns) section in `plugin.yml` of your project.
+
+```yaml
+name: MyPlugin
+version: 1.0
+main: net.william278.myplugin.MyPlugin
+author: William278
+description: 'A plugin that hooks with the HuskTowns v1 API!'
+softdepend: # Or, use 'depend' here
+  - HuskTowns
 ```
 
-### HuskTownsAPI.getInstance()
-Once you have added the API dependency, you can get an instance of it using `HuskTownsAPI.getInstance()`. This is the entrypoint for utilising the various methods, which you can look at on the [Javadoc](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskTowns/latest/javadoc/).
+### 1.4. Getting an instance of the API
+Once you have added the API dependency, you can get an instance of it using `HuskTownsAPI.getInstance()`. This is the entrypoint for utilising the various methods, which you can look at on the [Javadoc](https://javadoc.jitpack.io/com/github/WiIIiam278/HuskTowns/husktowns/1.8.2/javadoc/).
 
-## Using the API
-### Check if a location or block is in the wilderness
+## 2 API Examples
+### 2.1 Check if a location or block is in the wilderness
 
 #### Method
 ```java
@@ -113,7 +108,7 @@ if (isWilderness(location)) {
 }
 ```
 
-### Get the name of a town at a location
+### 2.2 Get the name of a town at a location
 
 #### Method
 ```java
@@ -135,7 +130,7 @@ if (townName == null) {
 }
 ```
 
-### Get whether a player is in a town
+### 2.3 Get whether a player is in a town
 
 #### Method
 ```java
@@ -157,7 +152,7 @@ if (inTown) {
 }
 ```
 
-### Get the name of a town a player is in
+### 2.4 Get the name of a town a player is in
 
 #### Method
 ```java
@@ -179,7 +174,7 @@ if (townName == null) {
 }
 ```
 
-### Get whether the player can build at a location. There are also methods for checking if a player can open containers / interact with the environment.
+### 2.5 Get whether the player can build at a location. There are also methods for checking if a player can open containers / interact with the environment.
 
 #### Method
 ```java
@@ -202,7 +197,7 @@ if (canBuild) {
 }
 ```
 
-### Get a list of all the town names
+### 2.6 Get a list of all the town names
 #### Method
 ```java
 /**
@@ -222,7 +217,7 @@ for (String townName : towns) {
 player.sendMessage("Towns on the server: " + joiner.toString());
 ```
 
-### Get a list of all the town names who have a public spawn
+### 2.7 Get a list of all the town names who have a public spawn
 #### Method
 ```java
 /**
@@ -242,7 +237,7 @@ for (String townName : publicSpawnTowns ) {
 player.sendMessage("Towns you can build in: " + joiner.toString());
 ```
 
-### Get town bio / greeting / farewell message
+### 2.8 Get town bio / greeting / farewell message
 #### Methods
 ```java
 /**
