@@ -1,5 +1,3 @@
-![](https://jitpack.io/v/net.william278/HuskTowns.svg)
-
 > ⚠️ **API v1 is deprecated**. Please refer to the new HuskTowns [[API]] v2 for the current API specification.
 
 The HuskTowns API v1 provides methods to get data from HuskTowns directly. API v1 has been deprecated and superceeded by the HuskTownsAPI v2 (See the new [[API]] documentation for more information).
