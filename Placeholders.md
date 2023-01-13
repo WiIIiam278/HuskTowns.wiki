@@ -9,26 +9,30 @@ HuskTowns provides placeholders through the [PlaceholderAPI (PAPI) plugin](https
    * You can test these in-game with the `/papi parse <player> <placeholder>` command
 
 ## Placeholders
-> ℹ️ During startup, town caches may take a shot while to initialise; during this time, placeholders will display "Loading..." text.
-
-Placeholder | Replaced with | Notes
------------- | ------------ | ------------ 
-`%husktowns_town_name%` | Name of the town the player is in | "Not in town" if they aren't in a town.
-`%husktowns_town_role%` | The player's current role (`mayor`, `trusted`, `citizen`) | "Not in town" if they aren't in a town.
-`%husktowns_town_mayor%` | Username of the mayor of the town the player is in | "Not in town" if they aren't in a town.
-`%husktowns_town_color%` | Hexadecimal color of the player's town (#abcdef) | "#fffff" if they aren't in a town; "#aaaaa" during cache initialisation
-`%husktowns_town_members%` | Comma-separated list of members (William278, MeetThePro, Steve) | "Not in town" if they aren't in a town.
-`%husktowns_town_member_count%` | Number of members in the player's town | "Not in town" if they aren't in a town.
-`%husktowns_town_coffer_balance%` | Bank balance of the town the player is in
-`%husktowns_town_level%` | Level of the town the player is in
-`%husktowns_current_location_town%` | Name of the town who own's the claim the player is in | "Wilderness" if it is unclaimed
-`%husktowns_current_location_can_build%` | "Yes" or "No" if the player can build at their location | -
-`%husktowns_current_location_can_build_mark%` | "✔" or "✘" if the player can build at their location | Instead of "Loading...", displays a loading icon instead while caches are initialising.
-`%husktowns_current_location_claim_type%` | Type of the claim the player is standing in (`regular`, `plot`, `farm`) | "Wilderness" if unclaimed
-`%husktowns_current_location_claim_time%`| Formatted date of when the claim being stood in was made | "Not claimed" if unclaimed
-`%husktowns_current_location_claimer%` | Name of the person who made the claim being stood in | "Not claimed" if unclaimed
-`%husktowns_current_location_claimer_uuid%` | UUID of the person who made the claim being stood in | "Not claimed" if unclaimed
-`%husktowns_current_location_plot_owner%` | Name of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
-`%husktowns_current_location_plot_owner_uuid%` | UUID of the person who owns the plot claim being stood in | "Not claimed" if unclaimed; "Not a plot chunk" if it's not a plot.
-`%husktowns_current_location_town_coffer_balance%` | Bank balance of the town that owns the claim the player is currently standing in
-`%husktowns_current_location_town_level%` | Level of the town that owns the claim the player is currently standing in
+| Placeholder                                             | Replacement                      | Notes                                                            |
+|---------------------------------------------------------|----------------------------------|------------------------------------------------------------------|
+| `%husktowns_town_name%`                                 | `Waterside`                      | Name of town the player is in                                    |
+| `%husktowns_town_role%`                                 | `Citizen`                        | Name of the role the player has in their town                    |
+| `%husktowns_town_mayor%`                                | `William278`                     | Name of the player's town mayor                                  |
+| `%husktowns_town_color%`                                | `#ff1200`                        | Color of the town                                                |
+| `%husktowns_town_members%`                              | `Mark12, William278, MeetThePro` | List of members of the player's town                             |
+| `%husktowns_town_member_count%`                         | `3`                              | Number of members of the player's town                           |
+| `%husktowns_town_claim_count%`                          | `4`                              | Number of claims made by the player's town                       |
+| `%husktowns_town_max_claims%`                           | `6`                              | Maximum number of claims the player's town can make              |
+| `%husktowns_town_max_members%`                          | `5`                              | Maximum number of members the player's town can have             |
+| `%husktowns_town_money%`                                | `1230.32`                        | Balance of the player's town                                     |
+| `%husktowns_town_level_up_cost%`                        | `1500.00`                        | Cost for the player's town's next level up'                      |
+| `%husktowns_town_level%`                                | `1`                              | Current level of the player's town                               |
+| `%husktowns_town_max_level%`                            | `20`                             | Maximum town level                                               |
+| `%husktowns_town_current_location_town%`                | `Tomoeda`                        | Name of the town who owns the claim the player is in             |
+| `%husktowns_town_current_location_can_build%`           | `No`                             | If the player can build in the claim they are in                 |
+| `%husktowns_town_current_location_can_interact%`        | `Yes`                            | If the player can interact in the claim they are in              |
+| `%husktowns_town_current_location_can_open_containers%` | `No`                             | If the player can open containers in the claim they are in       |
+| `%husktowns_town_current_location_claim_type%`          | `Plot`                           | The type of claim they are in (`Claim`, `Plot`, `Farm`)          |
+| `%husktowns_town_current_location_plot_members%`        | `Sakura32, Toya567`              | If this is a plot, the name of members of the plot               |
+| `%husktowns_town_current_location_plot_managers%`       | `Sakura32`                       | If this is a plot, the name of managers of the plot              |
+| `%husktowns_town_current_location_town_money%`          | `1130.50`                        | Balance of the town who owns the claim the player is in          |
+| `%husktowns_town_current_location_town_level%`          | `3`                              | Level of the town who owns the claim the player is in            |
+| `%husktowns_town_current_location_town_level_up_cost%`  | `2400.00`                        | Cost of the town who owns the claim the player is in to level up |
+| `%husktowns_town_current_location_town_max_claims%`     | `15`                             | Maximum number of claims of the town the player is in can make   |
+| `%husktowns_town_current_location_town_max_members%`    | `20`                             | Maximum numebr of members the town the player is in can have     |
