@@ -9,7 +9,10 @@
 * 🗺️ [[Map Integration]]
 * ✍️ [[Placeholder Support]]
 * 🔨 [[Town Roles]]
-* 📦 [[API v1]]
+* 📦 [[API]]
+  * 💡 [[API Examples]]
+  * ❗ [[API Events]] 
+  * 🕸️ [[API v1]]
 
 ## Links
 * 💻 [GitHub](https://github.com/WiIIiam278/HuskTowns)
