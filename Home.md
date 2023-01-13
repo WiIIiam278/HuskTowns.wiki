@@ -11,7 +11,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 ## Documentation
 * 🧶 [[LuckPerms Contexts]]
 * 🗺️ [[Map Integration]]
-* ✍️ [[Placeholder Support]]
+* ✍️ [[Placeholders]]
 * 🔨 [[Town Roles]]
 * 📦 [[API]]
   * 💡 [[API Examples]]

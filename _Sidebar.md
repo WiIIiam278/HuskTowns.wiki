@@ -7,7 +7,7 @@
 ## Documentation
 * 🧶 [[LuckPerms Contexts]]
 * 🗺️ [[Map Integration]]
-* ✍️ [[Placeholder Support]]
+* ✍️ [[Placeholders]]
 * 🔨 [[Town Roles]]
 * 📦 [[API]]
   * 💡 [[API Examples]]
