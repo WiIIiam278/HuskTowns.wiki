@@ -1,11 +1,14 @@
 HuskTowns provides several API events your plugin can listen to when players do certain town-related things. These events deal in HuskTowns class types, so you may want to familiarize yourself with the [API basics](API) first. Consult the Javadocs for more information&mdash;and don't forget to register your listener when listening for these event calls.
 
 ## List of API Events
-| Bukkit Event class     | Cancellable | Description                                                                    |
-|------------------------|:-----------:|--------------------------------------------------------------------------------|
-| `TownCreateEvent`      |      ✅      | Called when a town is created                                                  |
-| `TownDisbandEvent`     |      ✅      | Called when a town is deleted                                                  |
-| `ClaimEvent`           |      ✅      | Called when a player claims a chunk for a town                                 |
-| `UnClaimEvent`         |      ✅      | Called when a player deletes a claim                                           |
-| `PlayerEnterTownEvent` |      ✅      | Called when a player walks into a town claim from wilderness or another town   |
-| `PlayerLeaveTownEvent` |      ✅      | Called when a player walks out of a town claim into wilderness or another town |
+| Bukkit Event class      | Cancellable  | Description                                                                    |
+|-------------------------|:------------:|--------------------------------------------------------------------------------|
+| `TownCreateEvent`       |      ✅      | Called when a town is created                                                  |
+| `TownDisbandEvent`      |      ✅      | Called when a town is deleted                                                  |
+| `ClaimEvent`            |      ✅      | Called when a player claims a chunk for a town                                 |
+| `UnClaimEvent`          |      ✅      | Called when a player deletes a claim                                           |
+| `PlayerEnterTownEvent`  |      ✅      | Called when a player walks into a town claim from wilderness or another town   |
+| `PlayerLeaveTownEvent`  |      ✅      | Called when a player walks out of a town claim into wilderness or another town |
+| `MemberJoinEvent`       |      ✅      | Called when a player joins a town                                              |
+| `MemberLeaveEvent`      |      ✅      | Called when a player leaves or is evicted from a town                          |
+| `MemberRoleChangeEvent` |      ✅      | Called when a player is promoted or demoted within a town                      |
