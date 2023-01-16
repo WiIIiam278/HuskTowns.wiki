@@ -6,6 +6,7 @@
 * 📝 [[Translations]]
 
 ## Documentation
+* 🖥️ [[Commands]]
 * 🧶 [[LuckPerms Contexts]]
 * 🗺️ [[Map Integration]]
 * ✍️ [[Placeholders]]

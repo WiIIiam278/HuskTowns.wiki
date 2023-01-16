@@ -10,6 +10,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 * 📝 [[Translations]]
 
 ## Documentation
+* 🖥️ [[Commands]]
 * 🧶 [[LuckPerms Contexts]]
 * 🗺️ [[Map Integration]]
 * ✍️ [[Placeholders]]

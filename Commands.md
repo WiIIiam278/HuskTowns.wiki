@@ -1,7 +1,7 @@
 HuskTowns has a wide range of commands, each having corresponding permission nodes. Each command has a help menu that can be accessed to view these lists in-game.
 
 ## /town command
-The `/town` command (base permission: `husktowns.command.town`) is the entry point for all operations.
+The `/town` command (base permission: `husktowns.command.town`) is the entry point for all operations. In addition to these permissions, the player may need to have a  prerequisite *privilege* to use the command in the town they are in, based on their town role.
 
 | Command            | Description                                 | Permission                          |
 |--------------------|---------------------------------------------|-------------------------------------|

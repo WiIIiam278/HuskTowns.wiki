@@ -51,6 +51,11 @@ To view a list of members of any given town, grouped by role, use the `/town cen
 ### 2.4 Evicting members
 If you have the privilege to do so, you can evict a member with `/town evict <member>`. Note you cannot evict members with an equal or higher role than yourself.
 
+### 2.5 Leaving a town
+If you want to leave your town, you can do so with `/town leave`. The mayor cannot leave their own town; they must first transfer ownership or delete it instead.
+
+### 2.6 Transferring and deleting
+The mayor of the town can transfer ownership of it to another member of the town using `/town transfer <member>`. They can also choose to delete the town with `/town delete` if they wish, which will also remove all the towns' claims.
 
 ## 3 Levelling up your town
 Towns have a bank balance ("coffers") and level, which starts at 1. By levelling up your town, you can increase the maximum number of claims and members your town can make, as well as gain boosted crop growth rates and mob spawner spawn rates within your town's farm chunks.
