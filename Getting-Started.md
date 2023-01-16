@@ -20,6 +20,9 @@ If you are the member of a town, running the `/town` command on its' own will sh
 ### 1.3 Town list
 You can view a list of towns using the `/town list` command. You can use the pagination and filter buttons to change the list sorting if a lot of towns have been made. Clicking the name of towns on this list will show their town about page.
 
+### 1.4 Town chat
+You can send messages privately to fellow town members using `/town chat <message>`.
+
 ## 2 Adding members
 You can invite members to your town using `/town invite <player>`. Note you can only invite players who are not currently the member of a town.
 
