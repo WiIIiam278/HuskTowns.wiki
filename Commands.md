@@ -57,7 +57,7 @@ The `/admintown` command (base permission: `husktowns.command.admintown`) is for
 | `/admintown bonus`        | Apply or manage town bonuses            | `husktowns.command.admintown.bonus`        |
 
 
-The `husktowns.command.town.*` permission can be used to grant all administrator (`/admintown`) commands.
+The `husktowns.command.admintown.*` permission can be used to grant all administrator (`/admintown`) commands.
 
 ## /husktowns command
 The `/husktowns` command (base permission: `husktowns.command.husktowns`) is for plugin system maintenence and information.
@@ -70,7 +70,7 @@ The `/husktowns` command (base permission: `husktowns.command.husktowns`) is for
 | `/husktowns reload`  | Reload the plugin locales        | `husktowns.command.husktowns.reload`  |
 | `/husktowns migrate` | Carry out a migration            | `husktowns.command.husktowns.migrate` |
 
-The `husktowns.command.town.*` permission can be used to grant all system (`/husktowns`) commands.
+The `husktowns.command.husktowns.*` permission can be used to grant all system (`/husktowns`) commands.
 
 ## Additional permissions
 The following special permissions can also be used
