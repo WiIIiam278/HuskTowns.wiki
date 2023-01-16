@@ -35,9 +35,9 @@ Each role in the heirachy has associated privileges, including inherited privile
 | Role Weight | Role Name | Privileges                                                                                     |
 |:-----------:|:---------:|------------------------------------------------------------------------------------------------|
 |      3      |   Mayor   | `set_bio`, `evict`, `promote`, `demote`, `withdraw`, `level_up`, `set_rules`, `rename`, `set_color` |
-|      2      |  Trustee  | `set_farm`, `set_plot`, `manage_plot_members`, `trusted_access`, `unclaim`, `claim`, `set_greeting`, `set_farewell`, `invite`, `set_spawn`, `spawn_privacy`, `view_logs` |
-|      1      | Resident  | `deposit`, `chat`, `spawn`
-|
+|      2      |  Trustee  | `set_farm`, `set_plot`, `manage_plot_members`, `trusted_access`, `unclaim`, `claim`, `set_greeting`, `set_farewell`, `invite`, `set_spawn`, `spawn_privacy`, `view_logs`|
+|      1      | Resident  | `deposit`, `chat`, `spawn`|
+
 </details>
 
 See [[Town Roles]] for more information on role customisation.
