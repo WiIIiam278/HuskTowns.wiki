@@ -4,6 +4,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 
 ## Guides
 * 📚 [[Setup]]
+* 🏙️ [[Getting Started]]
 * ⛅ [[Redis Support]]
 * 📄 [[Config Files]]
 * 📝 [[Translations]]

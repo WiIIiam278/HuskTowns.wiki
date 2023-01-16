@@ -1,5 +1,6 @@
 ## Guides
 * 📚 [[Setup]]
+* 🏙️ [[Getting Started]]
 * ⛅ [[Redis Support]]
 * 📄 [[Config Files]]
 * 📝 [[Translations]]
