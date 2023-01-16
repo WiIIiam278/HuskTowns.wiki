@@ -1,4 +1,4 @@
-To get started in HuskTowns, you'll need to either make or accept an invite from another player to join a town. Players can only be in one town at a time. Each town has a single mayor.
+To get started in HuskTowns, you'll need to either make a new town, or accept an invite from another player to join one. Players can only be in one town at a time and each town has a single mayor.
 
 ## 1 Creating a town
 To make a town, type `/town create <name>`. This will make a new town at level 1 with the given name. The name must not contain any whitespace characters.
