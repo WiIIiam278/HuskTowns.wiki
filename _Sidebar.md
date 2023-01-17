@@ -1,16 +1,17 @@
 ## Guides
 * 📚 [[Setup]]
 * 🏙️ [[Getting Started]]
-* ⛅ [[Redis Support]]
+* 📦 [[Legacy Migration]]
 * 📄 [[Config Files]]
+* 🔨 [[Town Roles]]
 * 📝 [[Translations]]
 
 ## Documentation
 * 🖥️ [[Commands]]
+* ⛅ [[Redis Support]]
 * 🧶 [[LuckPerms Contexts]]
 * 🗺️ [[Map Integration]]
 * ✍️ [[Placeholders]]
-* 🔨 [[Town Roles]]
 * 📦 [API v2](API)
   * 💡 [[API Examples]]
   * ❗ [[API Events]] 

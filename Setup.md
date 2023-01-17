@@ -40,3 +40,8 @@ These instructions are for installing HuskTowns on multiple Spigot servers and h
 ### 5. Restart your servers one last time
 - Provided your MySQL datbase credentials were correct, your network should now be setup to use HuskTowns!
 - You can delete the `HuskTownsData.db` SQLite flatfile that was generated, if you would like.
+
+## Next steps
+* [[Getting Started]]
+* [[Config Files]]
+* [Commands & Permissions](Commands)
