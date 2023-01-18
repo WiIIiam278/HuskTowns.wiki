@@ -42,4 +42,4 @@ The followign table contains the available placeholders. You can customise the r
 ¹ &mdash; Or, `Not in town` if the player is not in a town <br/>
 ² &mdash; Or, `Wilderness` if they are not standing in a claim <br/>
 ³ &mdash; Or, `Not in claim` if they are not standing in a claim <br/>
-⁴ &mdash; Dispalys `Not in claim` if they are not standing in a claim and `Not a plot` if they are not in a plot
+⁴ &mdash; Displays `Not in claim` if they are not standing in a claim and `Not a plot` if they are not in a plot
