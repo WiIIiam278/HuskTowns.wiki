@@ -10,21 +10,21 @@ HuskTowns provides placeholders through the [PlaceholderAPI (PAPI) plugin](https
 
 ## Placeholders
 The followign table contains the available placeholders. You can customise the replacement messages in the plugin locales file. If you wish to customise the Yes/No messages, please edit your PlaceholderAPI config as those are sourced from there.
-| Placeholder                                             | Replacement                      | Notes                                                             |
-|---------------------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| `%husktowns_town_name%`                                 | `Waterside`                      | Name of town the player is in¹                                    |
-| `%husktowns_town_role%`                                 | `Citizen`                        | Name of the role the player has in their town¹                    |
-| `%husktowns_town_mayor%`                                | `William278`                     | Name of the player's town mayor¹                                  |
-| `%husktowns_town_color%`                                | `#ff1200`                        | Color of the player's town¹                                       |
-| `%husktowns_town_members%`                              | `Mark12, William278, MeetThePro` | List of members of the player's town¹                             |
-| `%husktowns_town_member_count%`                         | `3`                              | Number of members of the player's town¹                           |
-| `%husktowns_town_claim_count%`                          | `4`                              | Number of claims made by the player's town¹                       |
-| `%husktowns_town_max_claims%`                           | `6`                              | Maximum number of claims the player's town can make¹              |
-| `%husktowns_town_max_members%`                          | `5`                              | Maximum number of members the player's town can have¹             |
-| `%husktowns_town_money%`                                | `1230.32`                        | Balance of the player's town¹                                     |
-| `%husktowns_town_level_up_cost%`                        | `1500.00`                        | Cost for the player's town's next level up¹                       |
-| `%husktowns_town_level%`                                | `1`                              | Current level of the player's town¹                               |
-| `%husktowns_town_max_level%`                            | `20`                             | Maximum town level                                                |
+| Placeholder                                        | Replacement                      | Notes                                                             |
+|----------------------------------------------------|----------------------------------|-------------------------------------------------------------------|
+| `%husktowns_town_name%`                            | `Waterside`                      | Name of town the player is in¹                                    |
+| `%husktowns_town_role%`                            | `Citizen`                        | Name of the role the player has in their town¹                    |
+| `%husktowns_town_mayor%`                           | `William278`                     | Name of the player's town mayor¹                                  |
+| `%husktowns_town_color%`                           | `#ff1200`                        | Color of the player's town¹                                       |
+| `%husktowns_town_members%`                         | `Mark12, William278, MeetThePro` | List of members of the player's town¹                             |
+| `%husktowns_town_member_count%`                    | `3`                              | Number of members of the player's town¹                           |
+| `%husktowns_town_claim_count%`                     | `4`                              | Number of claims made by the player's town¹                       |
+| `%husktowns_town_max_claims%`                      | `6`                              | Maximum number of claims the player's town can make¹              |
+| `%husktowns_town_max_members%`                     | `5`                              | Maximum number of members the player's town can have¹             |
+| `%husktowns_town_money%`                           | `1230.32`                        | Balance of the player's town¹                                     |
+| `%husktowns_town_level_up_cost%`                   | `1500.00`                        | Cost for the player's town's next level up¹                       |
+| `%husktowns_town_level%`                           | `1`                              | Current level of the player's town¹                               |
+| `%husktowns_town_max_level%`                       | `20`                             | Maximum town level                                                |
 | `%husktowns_current_location_town%`                | `Tomoeda`                        | Name of the town who owns the claim the player is in²             |
 | `%husktowns_current_location_can_build%`           | `No`                             | If the player can build in the claim they are in³                 |
 | `%husktowns_current_location_can_interact%`        | `Yes`                            | If the player can interact in the claim they are in³              |
