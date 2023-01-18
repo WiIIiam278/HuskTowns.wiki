@@ -25,18 +25,18 @@ The followign table contains the available placeholders. You can customise the r
 | `%husktowns_town_level_up_cost%`                        | `1500.00`                        | Cost for the player's town's next level up¹                       |
 | `%husktowns_town_level%`                                | `1`                              | Current level of the player's town¹                               |
 | `%husktowns_town_max_level%`                            | `20`                             | Maximum town level                                                |
-| `%husktowns_town_current_location_town%`                | `Tomoeda`                        | Name of the town who owns the claim the player is in²             |
-| `%husktowns_town_current_location_can_build%`           | `No`                             | If the player can build in the claim they are in³                 |
-| `%husktowns_town_current_location_can_interact%`        | `Yes`                            | If the player can interact in the claim they are in³              |
-| `%husktowns_town_current_location_can_open_containers%` | `No`                             | If the player can open containers in the claim they are in³       |
-| `%husktowns_town_current_location_claim_type%`          | `Plot`                           | The type of claim they are in (`Claim`, `Plot`, `Farm`)³          |
-| `%husktowns_town_current_location_plot_members%`        | `Sakura32, Toya567`              | If this is a plot, the name of members of the plot⁴               |
-| `%husktowns_town_current_location_plot_managers%`       | `Sakura32`                       | If this is a plot, the name of managers of the plot⁴              |
-| `%husktowns_town_current_location_town_money%`          | `1130.50`                        | Balance of the town who owns the claim the player is in³          |
-| `%husktowns_town_current_location_town_level%`          | `3`                              | Level of the town who owns the claim the player is in³            |
-| `%husktowns_town_current_location_town_level_up_cost%`  | `2400.00`                        | Cost of the town who owns the claim the player is in to level up³ |
-| `%husktowns_town_current_location_town_max_claims%`     | `15`                             | Maximum number of claims of the town the player is in can make³   |
-| `%husktowns_town_current_location_town_max_members%`    | `20`                             | Maximum number of members the town the player is in can have³     |
+| `%husktowns_current_location_town%`                | `Tomoeda`                        | Name of the town who owns the claim the player is in²             |
+| `%husktowns_current_location_can_build%`           | `No`                             | If the player can build in the claim they are in³                 |
+| `%husktowns_current_location_can_interact%`        | `Yes`                            | If the player can interact in the claim they are in³              |
+| `%husktowns_current_location_can_open_containers%` | `No`                             | If the player can open containers in the claim they are in³       |
+| `%husktowns_current_location_claim_type%`          | `Plot`                           | The type of claim they are in (`Claim`, `Plot`, `Farm`)³          |
+| `%husktowns_current_location_plot_members%`        | `Sakura32, Toya567`              | If this is a plot, the name of members of the plot⁴               |
+| `%husktowns_current_location_plot_managers%`       | `Sakura32`                       | If this is a plot, the name of managers of the plot⁴              |
+| `%husktowns_current_location_town_money%`          | `1130.50`                        | Balance of the town who owns the claim the player is in³          |
+| `%husktowns_current_location_town_level%`          | `3`                              | Level of the town who owns the claim the player is in³            |
+| `%husktowns_current_location_town_level_up_cost%`  | `2400.00`                        | Cost of the town who owns the claim the player is in to level up³ |
+| `%husktowns_current_location_town_max_claims%`     | `15`                             | Maximum number of claims of the town the player is in can make³   |
+| `%husktowns_current_location_town_max_members%`    | `20`                             | Maximum number of members the town the player is in can have³     |
 
 
 ¹ &mdash; Or, `Not in town` if the player is not in a town <br/>
