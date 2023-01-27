@@ -58,7 +58,7 @@ If you want to leave your town, you can do so with `/town leave`. The mayor cann
 The mayor of the town can transfer ownership of it to another member of the town using `/town transfer <member>`. They can also choose to delete the town with `/town delete` if they wish, which will also remove all the towns' claims.
 
 ## 3 Levelling up your town
-Towns have a bank balance ("coffers") and level, which starts at 1. By levelling up your town, you can increase the maximum number of claims and members your town can make, as well as gain boosted crop growth rates and mob spawner spawn rates within your town's farm chunks.
+Towns have a bank balance ("coffers") and level, which starts at 1. By levelling up your town, you can increase the maximum number of claims and members your town can have, as well as gain boosted crop growth rates and mob spawner spawn rates within your town's farm chunks.
 
 To level up your town, you must deposit money into your town coffers using `/town deposit <amount>`. When your town meets the level up threshold, you can then use `/town levelup` to spend money out of your town coffers to raise your town level by 1. Members with privileges can also do `/town withdraw <amount>` to withdraw from the town coffers at any time.
 
