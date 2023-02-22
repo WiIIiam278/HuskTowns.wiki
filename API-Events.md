@@ -9,6 +9,7 @@ Consult the Javadocs for more information&mdash;and don't forget to register you
 | `TownDisbandEvent`      |      ✅      | Called when a town is deleted                                                  |
 | `ClaimEvent`            |      ✅      | Called when a player claims a chunk for a town                                 |
 | `UnClaimEvent`          |      ✅      | Called when a player deletes a claim                                           |
+| `UnClaimAllEvent`       |      ✅      | Called when a player deletes all of a town's claims                            |
 | `PlayerEnterTownEvent`  |      ✅      | Called when a player walks into a town claim from wilderness or another town   |
 | `PlayerLeaveTownEvent`  |      ✅      | Called when a player walks out of a town claim into wilderness or another town |
 | `MemberJoinEvent`       |      ✅      | Called when a player joins a town                                              |
