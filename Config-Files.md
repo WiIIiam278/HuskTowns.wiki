@@ -79,7 +79,13 @@ towns:
   # Town settings. Check rules.yml, roles.yml and levels.yml for more settings
   allow_unicode_names: false
   allow_unicode_bios: true
-  admin_town_name: Admin
+  # The minimum distance apart towns must be, in chunks
+  minimum_chunk_separation: 0
+  # Require towns to have all their claims adjacent to each other
+  require_claim_adjacency: false
+  # Admin Town settings for changing how admin claims look
+  admin_town_name: 'Admin'
+  admin_town_color: '#ff0000'
 ```
 
 </details>
