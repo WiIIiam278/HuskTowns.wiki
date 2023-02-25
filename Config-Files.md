@@ -63,6 +63,18 @@ general:
   max_inspection_distance: 80
   claim_map_width: 9
   claim_map_height: 9
+  first_claim_auto_setspawn: false
+  brigadier_tab_completion: true
+  allow_friendly_fire: false
+  unclaimable_worlds:
+   - world_nether
+   - world_the_end
+  prohibited_town_names:
+   - Administrators
+   - Moderators
+   - Mods
+   - Staff
+   - Server
   # Enable economy features. Requires Vault or RedisEconomy
   economy_hook: true
   # Provide permission contexts via LuckPerms
