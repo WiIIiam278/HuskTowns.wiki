@@ -26,7 +26,7 @@ Add the repository to your `pom.xml` as per below.
     </repository>
 </repositories>
 ```
-Add the dependency to your `pom.xml` as per below. Replace `version` with the latest version of HuskTowns: ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskTowns?color=%23282828&label=%20&style=flat-square)
+Add the dependency to your `pom.xml` as per below. Replace `version` with the latest version of HuskTowns (without the v): ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskTowns?color=%23282828&label=%20&style=flat-square)
 ```xml
 <dependency>
     <groupId>net.william278</groupId>
@@ -49,7 +49,7 @@ allprojects {
 	}
 }
 ```
-Add the dependency as per below. Replace `version` with the latest version of HuskTowns: ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskTowns?color=%23282828&label=%20&style=flat-square)
+Add the dependency as per below. Replace `version` with the latest version of HuskTowns (without the v): ![Latest version](https://img.shields.io/github/v/tag/WiIIiam278/HuskTowns?color=%23282828&label=%20&style=flat-square)
 
 ```groovy
 dependencies {
