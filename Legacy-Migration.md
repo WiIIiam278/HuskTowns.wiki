@@ -5,7 +5,7 @@ HuskTowns' migrator will migrate all existing claims to HuskTowns v2.x&mdash;*ex
 ## Migration walkthrough
 > ✅ Ensure all servers are offline and that users cannot connect to your network before beginning migration
 
-Please follow the steps below to upgrade from HuskTowns v1.8.2 If you are runnign an earlier version, please update to HuskTowns v1.8.2 first before migrating from v2.x.
+Please follow the steps below to upgrade from HuskTowns v1.8.2. If you are running an earlier version, please update to HuskTowns v1.8.2 first before migrating from v2.x.
 
 ### 1 Removing the old files
 1. Navigate to `~/plugins/HuskTowns/` on your server
@@ -19,7 +19,7 @@ Please follow the steps below to upgrade from HuskTowns v1.8.2 If you are runnig
 3. Open the newly generated `config.yml` and your old v1 `config.yml` you copied over earlier side-by-side.
    1. If you previously used MySQL: set the database type to `MYSQL` and enter your connection credentials&mdash;but make sure that the table names are new names and do not match the existing table names used.
    2. If you previously used cross-server ("bungee") mode: ensure the cross-server mode setting is set to true in this file
-   3. Fill in other settings to match your existing setings with their equivalents (e.g. the Admin town name, etc). 
+   3. Fill in other settings to match your existing settings with their equivalents (e.g. the Admin town name, etc). 
    4. Make sure the disabled worlds lists in both config files match so that HuskTowns correctly generates the needed claim worlds.
 4. *If you customised the town roles previously*: Open the newly generated `roles.yml` and your old v1 `config.yml` you copied over earlier side-by-side.
    1. Under "names" in the new file, enter the role name and associated weight as it is defined in the old config file
