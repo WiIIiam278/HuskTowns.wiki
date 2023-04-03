@@ -7,6 +7,7 @@ This page contains the configuration structure for HuskTowns.
   - 📄 `roles.yml`: Town role heirachy
   - 📄 `rules.yml`: Default town/wilderness claim/flag rules
   - 📄 `server.yml`: (Cross-server setups only) Server ID configuration
+  - 📄 `advancements.json`: Town advancements JSON file (see [[Town Advancements]])
   - 📄 `messages-xx-xx.yml`: Plugin locales, formatted in MineDown (see [[Translations]])
 
 ## Example files
@@ -42,8 +43,8 @@ database:
       timeout: 20000
   table_names:
     claim_data: husktowns_claim_worlds
-    user_data: husktowns_users
     town_data: husktowns_town_data
+    user_data: husktowns_users
 cross_server:
   # Synchronise towns across a proxy network. Requires MySQL. Don't forget to update server.yml
   enabled: false
@@ -67,18 +68,22 @@ general:
   brigadier_tab_completion: true
   allow_friendly_fire: false
   unclaimable_worlds:
-   - world_nether
-   - world_the_end
+  - world_nether
+  - world_the_end
   prohibited_town_names:
-   - Administrators
-   - Moderators
-   - Mods
-   - Staff
-   - Server
+  - Administrators
+  - Moderators
+  - Mods
+  - Staff
+  - Server
+  # Add special advancements for town progression to your server
+  do_advancements: true
   # Enable economy features. Requires Vault or RedisEconomy
   economy_hook: true
   # Provide permission contexts via LuckPerms
   luckperms_contexts_hook: true
+  # Use PlaceholderAPI for placeholders
+  placeholderapi_hook: true
   # Use HuskHomes for improved teleportation
   huskhomes_hook: true
   # Show town information on your Player Analytics web panel
@@ -95,9 +100,10 @@ towns:
   minimum_chunk_separation: 0
   # Require towns to have all their claims adjacent to each other
   require_claim_adjacency: false
-  # Admin Town settings for changing how admin claims look
-  admin_town_name: 'Admin'
-  admin_town_color: '#ff0000'
+  admin_town:
+    # Admin Town settings for changing how admin claims look
+    name: Admin
+    color: '#ff0000'
 ```
 
 </details>
