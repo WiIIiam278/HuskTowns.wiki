@@ -8,6 +8,7 @@ Welcome! This is the plugin documentation for HuskTowns. Please click through to
 * 📦 [[Legacy Migration]]
 * 📄 [[Config Files]]
 * 🔨 [[Town Roles]]
+* 🌟 [[Town Advancements]]
 * 📝 [[Translations]]
 
 ## Documentation
