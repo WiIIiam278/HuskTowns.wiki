@@ -1,3 +1,6 @@
+The Town Advancements feature provides a fun way of both teaching your players how to use HuskTowns as well as provide engaging challenges to keep growing them. Town advancements can be customized through the `advancements.json` file, located in `/plugins/HuskTowns/`.
+
+## List of advancements
 |                                                                    Icon                                                                    | Name                                           | Description                                       | Unlocks                                                    |
 |:------------------------------------------------------------------------------------------------------------------------------------------:|------------------------------------------------|---------------------------------------------------|------------------------------------------------------------|
 |      ![icon](https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.16.5/assets/minecraft/textures/item/red_dye.png)      | **You Are (Not) Alone**                        | Have another member join your town                | Fallen Kingdom, Eight's a Crowd, Changing Of The Guard     |
