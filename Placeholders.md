@@ -43,7 +43,7 @@ The following table contains the available placeholders. You can customize the r
 ### Leaderboard placeholders
 These placeholders return the name of the town dependent on their position in the list of towns, sorted by their respective property (where 1 is the highest ranked town). Useful for making in-game leaderboards to promote competition among towns!
 
-* %husktowns_town_leaderboard_members_{index}% &mdash; Most members
-* %husktowns_town_leaderboard_claims_{index}% &mdash; Most claims
-* %husktowns_town_leaderboard_money_{index}% &mdash; Highest balance
-* %husktowns_town_leaderboard_level_{index}% &mdash; Highest level
+* `%husktowns_town_leaderboard_members_{index}%` &mdash; Most members
+* `%husktowns_town_leaderboard_claims_{index}%` &mdash; Most claims
+* `%husktowns_town_leaderboard_money_{index}%` &mdash; Highest balance
+* `%husktowns_town_leaderboard_level_{index}%` &mdash; Highest level
