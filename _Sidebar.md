@@ -4,6 +4,7 @@
 * 📦 [[Legacy Migration]]
 * 📄 [[Config Files]]
 * 🔨 [[Town Roles]]
+* 🌟 [[Town Advancements]]
 * 📝 [[Translations]]
 
 ## Documentation
