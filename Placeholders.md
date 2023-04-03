@@ -1,21 +1,15 @@
-HuskTowns provides placeholders through the [PlaceholderAPI (PAPI) plugin](https://github.com/PlaceholderAPI/PlaceholderAPI) via a [special expansion](https://api.extendedclip.com/expansions/husktowns/).
-
-## Setup
-1. Install PAPI and HuskTowns (version 1.3.1+) on your server
-2. Run `/papi ecloud download HuskTowns` to download the HuskTowns expansion
-   * If that doesn't work, download `HuskTowns-Expansion.jar` from the [PlaceholderAPI eCloud](https://api.extendedclip.com/expansions/husktowns/) and manually place this in your expansions directory under `/plugins/PlaceholderAPI/expansions`
-3. Type `/papi reload` or restart the server
-4. You will now be able to make use of the supported placeholders (see below)
-   * You can test these in-game with the `/papi parse <player> <placeholder>` command
+If you have [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) installed, HuskTowns (v2.2+) will automatically register a hook providing a number of placeholders that will be replaced with their appropriate values.
 
 ## Placeholders
-The followign table contains the available placeholders. You can customise the replacement messages in the plugin locales file. If you wish to customise the Yes/No messages, please edit your PlaceholderAPI config as those are sourced from there.
+The following table contains the available placeholders. You can customize the replacement messages in the plugin locales file. If you wish to customize the Yes/No messages, please edit your PlaceholderAPI config as those are sourced from there.
+
+### Standard placeholders
 | Placeholder                                        | Replacement                      | Notes                                                             |
 |----------------------------------------------------|----------------------------------|-------------------------------------------------------------------|
 | `%husktowns_town_name%`                            | `Waterside`                      | Name of town the player is in¹                                    |
 | `%husktowns_town_role%`                            | `Citizen`                        | Name of the role the player has in their town¹                    |
 | `%husktowns_town_mayor%`                           | `William278`                     | Name of the player's town mayor¹                                  |
-| `%husktowns_town_color%`                           | `#ff1200`                        | Color of the player's town¹                                       |
+| `%husktowns_town_color%`                           | `#ff1200`                        | Color of the player's town (gray if not in one)                   |
 | `%husktowns_town_members%`                         | `Mark12, William278, MeetThePro` | List of members of the player's town¹                             |
 | `%husktowns_town_member_count%`                    | `3`                              | Number of members of the player's town¹                           |
 | `%husktowns_town_claim_count%`                     | `4`                              | Number of claims made by the player's town¹                       |
@@ -26,6 +20,7 @@ The followign table contains the available placeholders. You can customise the r
 | `%husktowns_town_level%`                           | `1`                              | Current level of the player's town¹                               |
 | `%husktowns_town_max_level%`                       | `20`                             | Maximum town level                                                |
 | `%husktowns_current_location_town%`                | `Tomoeda`                        | Name of the town who owns the claim the player is in²             |
+| `%husktowns_current_location_town_color%`          | `#aaaaaa`                        | Color of the town who owns the claim the player is in⁵            |
 | `%husktowns_current_location_can_build%`           | `No`                             | If the player can build in the claim they are in³                 |
 | `%husktowns_current_location_can_interact%`        | `Yes`                            | If the player can interact in the claim they are in³              |
 | `%husktowns_current_location_can_open_containers%` | `No`                             | If the player can open containers in the claim they are in³       |
@@ -42,4 +37,13 @@ The followign table contains the available placeholders. You can customise the r
 ¹ &mdash; Or, `Not in town` if the player is not in a town <br/>
 ² &mdash; Or, `Wilderness` if they are not standing in a claim <br/>
 ³ &mdash; Or, `Not in claim` if they are not standing in a claim <br/>
-⁴ &mdash; Displays `Not in claim` if they are not standing in a claim and `Not a plot` if they are not in a plot
+⁴ &mdash; Displays `Not in claim` if they are not standing in a claim and `Not a plot` if they are not in a plot <br/>
+⁵ &mdash; Returns a gray color for wilderness (if they are not standing in a claim)
+
+### Leaderboard placeholders
+These placeholders return the name of the town dependent on their position in the list of towns, sorted by their respective property (where 1 is the highest ranked town). Useful for making in-game leaderboards to promote competition among towns!
+
+* %husktowns_town_leaderboard_members_{index}% &mdash; Most members
+* %husktowns_town_leaderboard_claims_{index}% &mdash; Most claims
+* %husktowns_town_leaderboard_money_{index}% &mdash; Highest balance
+* %husktowns_town_leaderboard_level_{index}% &mdash; Highest level
