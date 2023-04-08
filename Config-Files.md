@@ -4,7 +4,7 @@ This page contains the configuration structure for HuskTowns.
 📁 `plugins/HuskTowns/`
   - 📄 `config.yml`: General plugin configuration
   - 📄 `levels.yml`: Town level requirements and limits
-  - 📄 `roles.yml`: Town role heirachy
+  - 📄 `roles.yml`: Town role hierarchy (see [[Town Roles]])
   - 📄 `rules.yml`: Default town/wilderness claim/flag rules
   - 📄 `server.yml`: (Cross-server setups only) Server ID configuration
   - 📄 `advancements.json`: Town advancements JSON file (see [[Town Advancements]])
