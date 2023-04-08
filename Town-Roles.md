@@ -54,8 +54,6 @@ roles:
 
 </details>
 
-### Roles
-
 ### Privileges
 Role privileges are how you specify what rights each role has in your town. The below table is a list of all these privileges and what rights they give each role. If you don't assign a privilege to a role, nobody will be able to perform that action, so make sure they are all assigned.
 
@@ -88,4 +86,4 @@ Role privileges are how you specify what rights each role has in your town. The 
 | `chat`                | Use the town chat                                      |
 | `spawn`               | Teleport to the town spawn if it is private            |
 
-Some actions are automatically given to only the mayor - such as the ability to disband and transfer ownership of a town. Only one player can be the mayor. If you'd like a "co-mayor" setup, it's recommended that you define two roles - one *true* "mayor" with the highest weighting, and a "co-mayor" weighting just below that, and assign that role all the privileges.
+Some actions are automatically given to only the mayor&mdash;such as the ability to disband and transfer ownership of a town. Only one player can be the mayor. If you'd like a "co-mayor" setup, it's recommended that you define two roles - one *true* "mayor" with the highest weighting, and a "co-mayor" weighting just below that, and assign that role all the privileges.
